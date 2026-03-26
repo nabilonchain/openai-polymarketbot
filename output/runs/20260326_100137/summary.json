@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-03-26T10:01:37.483543+00:00",
+  "weather_events_fetched": 182,
+  "temperature_like_event_titles": 145,
+  "signals_found": 3,
+  "tier_counts": {
+    "A": 3,
+    "B": 0
+  },
+  "timing_counts": {
+    "READY": 1,
+    "WAIT": 2,
+    "LATE": 0
+  },
+  "errors_count": 0,
+  "config": {
+    "BANKROLL_USD": 60.0,
+    "MIN_EDGE": 0.06,
+    "MIN_LIQUIDITY": 20.0,
+    "MIN_VOLUME": 20.0,
+    "MAX_EVENTS": 500,
+    "MAX_FORECAST_DAYS": 10,
+    "SIGMA_C": 2.4,
+    "SIGMA_F": 4.3,
+    "BASE_SHRINK": 0.55,
+    "TERMINAL_SHRINK": 0.4,
+    "MIN_DISTANCE_C": 1.0,
+    "MIN_DISTANCE_F": 1.8,
+    "STRONG_DISTANCE_C": 2.0,
+    "STRONG_DISTANCE_F": 3.6,
+    "EARLY_HOURS": 36.0,
+    "READY_MIN_HOURS": 6.0,
+    "LATE_HOURS": 6.0,
+    "EARLY_ENTRY_MIN_EDGE": 0.2
+  }
+}

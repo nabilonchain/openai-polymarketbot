@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-03-26T08:51:53.312646+00:00",
+  "weather_events_fetched": 183,
+  "temperature_like_event_titles": 146,
+  "signals_found": 3,
+  "tier_counts": {
+    "A": 1,
+    "B": 2
+  },
+  "errors_count": 0
+}

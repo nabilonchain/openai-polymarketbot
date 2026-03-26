@@ -1,0 +1,8 @@
+Top Signals
+
+1. tier=A | edge=26.77% | dist=2.50C | Highest temperature in Seoul on March 29? | best=Will the highest temperature in Seoul be 17°C or higher on March 29? | market=22.50% | raw=89.44% | cal=49.27%
+   rationale: large edge, strong threshold distance, terminal bucket neighbor check skipped
+2. tier=A | edge=25.74% | dist=3.80C | Highest temperature in Toronto on March 27? | best=Will the highest temperature in Toronto be 3°C or higher on March 27? | market=32.00% | raw=96.34% | cal=57.74%
+   rationale: large edge, strong threshold distance, terminal bucket neighbor check skipped
+3. tier=A | edge=6.76% | dist=1.00C | Highest temperature in Toronto on March 29? | best=Will the highest temperature in Toronto be 10°C or higher on March 29? | market=56.50% | raw=73.40% | cal=63.26%
+   rationale: positive edge, acceptable threshold distance, terminal bucket neighbor check skipped

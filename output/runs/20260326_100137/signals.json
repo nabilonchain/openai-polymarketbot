@@ -1,0 +1,806 @@
+[
+  {
+    "event_title": "Highest temperature in Toronto on March 27?",
+    "city": "Toronto",
+    "country": "Canada",
+    "target_date": "2026-03-27",
+    "hours_to_target_end": 37.95,
+    "unit": "C",
+    "forecast_temp_max": 7.8,
+    "best_outcome": "Will the highest temperature in Toronto be 3°C or higher on March 27?",
+    "best_outcome_market_prob": 0.325,
+    "raw_model_prob": 0.9864,
+    "best_outcome_model_prob": 0.5896,
+    "edge": 0.2646,
+    "expected_value_per_dollar": 0.2646,
+    "threshold_distance": 4.8,
+    "liquidity": 1430.6,
+    "volume": 3202.12,
+    "slug": "highest-temperature-in-toronto-on-march-27-2026-3corhigher",
+    "condition_id": "0x15fe22114b12af7be6c4fb9794c070aed33072957bbfad3c7c728788fff193dd",
+    "child_count": 11,
+    "sanity_passed": true,
+    "inversion_applied": false,
+    "stale_market": false,
+    "neighbor_ok": true,
+    "tier": "A",
+    "timing": "READY",
+    "size_pct": 0.05,
+    "size_usd": 3.0,
+    "rationale": [
+      "large edge",
+      "strong threshold distance",
+      "terminal bucket neighbor check skipped",
+      "early but exceptionally strong"
+    ],
+    "outcomes": [
+      {
+        "label": "Will the highest temperature in Toronto be -7°C or below on March 27?",
+        "market_prob": 0.0035,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0021,
+        "edge": -0.0014,
+        "ev_per_dollar": -0.0014,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-7corbelow",
+        "condition_id": "0xc9ed5469d5f9474b6ef3296263e5ced35d54012115cfc98fd81678176690a46d",
+        "liquidity": 3338.68,
+        "volume": 15251.29,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0035",
+          "0.9965"
+        ],
+        "clean_label": "-7°C or below"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -6°C on March 27?",
+        "market_prob": 0.002,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0009,
+        "edge": -0.0011,
+        "ev_per_dollar": -0.0011,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-6c",
+        "condition_id": "0x1959299558c31d5af338f485cf17f61947d8d9374d8ed8dfc821918e4df8bcee",
+        "liquidity": 3891.79,
+        "volume": 1844.07,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.002",
+          "0.998"
+        ],
+        "clean_label": "-6°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -5°C on March 27?",
+        "market_prob": 0.0015,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0007,
+        "edge": -0.0008,
+        "ev_per_dollar": -0.0008,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-5c",
+        "condition_id": "0x14687ead78115a59e7fb414ce6c3724e5dab7a746cdf3063a1959673064e4e5b",
+        "liquidity": 4169.91,
+        "volume": 16226.38,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0015",
+          "0.9985"
+        ],
+        "clean_label": "-5°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -4°C on March 27?",
+        "market_prob": 0.0075,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0034,
+        "edge": -0.0041,
+        "ev_per_dollar": -0.0041,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-4c",
+        "condition_id": "0x9a4af05b5e5768a4fddf72b261b4b6ac5b172dec0826c2dd29d9cc7b536366e2",
+        "liquidity": 3225.65,
+        "volume": 1972.28,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0075",
+          "0.9925"
+        ],
+        "clean_label": "-4°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -3°C on March 27?",
+        "market_prob": 0.004,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0018,
+        "edge": -0.0022,
+        "ev_per_dollar": -0.0022,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-3c",
+        "condition_id": "0x63a24ecab6cc42426f4c4d50e9109a6c42df79f6acbc7d5691c24d6715b738fe",
+        "liquidity": 3399.2,
+        "volume": 1283.87,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.004",
+          "0.996"
+        ],
+        "clean_label": "-3°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -2°C on March 27?",
+        "market_prob": 0.008,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0036,
+        "edge": -0.0044,
+        "ev_per_dollar": -0.0044,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-2c",
+        "condition_id": "0xbadddd744493797de056dceb3a97ba43318d01bf6cfe5c1e1276ee71cb29e721",
+        "liquidity": 2556.59,
+        "volume": 1035.18,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.008",
+          "0.992"
+        ],
+        "clean_label": "-2°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be -1°C on March 27?",
+        "market_prob": 0.0205,
+        "raw_model_prob": 0.0002,
+        "model_prob": 0.0093,
+        "edge": -0.0112,
+        "ev_per_dollar": -0.0112,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-neg-1c",
+        "condition_id": "0xa1705ad065ecd8808501659fd01d88dfebc5bcdaa3ef7e87962f63850df6324e",
+        "liquidity": 1668.59,
+        "volume": 1856.25,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0205",
+          "0.9795"
+        ],
+        "clean_label": "-1°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 0°C on March 27?",
+        "market_prob": 0.035,
+        "raw_model_prob": 0.0009,
+        "model_prob": 0.0162,
+        "edge": -0.0188,
+        "ev_per_dollar": -0.0188,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-0c",
+        "condition_id": "0x2f245de7979031f1dc8d05099d35412dd3d4080aceec4f530e1653d7c7fdae57",
+        "liquidity": 1973.21,
+        "volume": 1567.93,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.035",
+          "0.965"
+        ],
+        "clean_label": "0°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 1°C on March 27?",
+        "market_prob": 0.2565,
+        "raw_model_prob": 0.0032,
+        "model_prob": 0.1172,
+        "edge": -0.1393,
+        "ev_per_dollar": -0.1393,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-1c",
+        "condition_id": "0x366415f03eedbe98bf4193fa08ab65b7a48bbba0d02f2e059f0af7d091e7cd38",
+        "liquidity": 1340.19,
+        "volume": 1696.94,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.2565",
+          "0.7435"
+        ],
+        "clean_label": "1°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 2°C on March 27?",
+        "market_prob": 0.355,
+        "raw_model_prob": 0.0093,
+        "model_prob": 0.1649,
+        "edge": -0.1901,
+        "ev_per_dollar": -0.1901,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-2c",
+        "condition_id": "0x17bf2d8a7f40c45b302defff2e2e72a33e44b663c824d06dc310e55c7cea29b0",
+        "liquidity": 1486.74,
+        "volume": 1350.92,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.355",
+          "0.645"
+        ],
+        "clean_label": "2°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 3°C or higher on March 27?",
+        "market_prob": 0.325,
+        "raw_model_prob": 0.9864,
+        "model_prob": 0.5896,
+        "edge": 0.2646,
+        "ev_per_dollar": 0.2646,
+        "slug": "highest-temperature-in-toronto-on-march-27-2026-3corhigher",
+        "condition_id": "0x15fe22114b12af7be6c4fb9794c070aed33072957bbfad3c7c728788fff193dd",
+        "liquidity": 1430.6,
+        "volume": 3202.12,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.325",
+          "0.675"
+        ],
+        "clean_label": "3°C or higher"
+      }
+    ]
+  },
+  {
+    "event_title": "Highest temperature in Seoul on March 29?",
+    "city": "Seoul",
+    "country": "South Korea",
+    "target_date": "2026-03-29",
+    "hours_to_target_end": 85.95,
+    "unit": "C",
+    "forecast_temp_max": 18.7,
+    "best_outcome": "Will the highest temperature in Seoul be 17°C or higher on March 29?",
+    "best_outcome_market_prob": 0.23,
+    "raw_model_prob": 0.8203,
+    "best_outcome_model_prob": 0.4661,
+    "edge": 0.2361,
+    "expected_value_per_dollar": 0.2361,
+    "threshold_distance": 1.7,
+    "liquidity": 1172.12,
+    "volume": 907.38,
+    "slug": "highest-temperature-in-seoul-on-march-29-2026-17corhigher",
+    "condition_id": "0x808a09e181d30615b28e90590b1ea9a37c1e90fa643e99d08d899ba68981083e",
+    "child_count": 11,
+    "sanity_passed": true,
+    "inversion_applied": false,
+    "stale_market": false,
+    "neighbor_ok": true,
+    "tier": "A",
+    "timing": "WAIT",
+    "size_pct": 0.0,
+    "size_usd": 0.0,
+    "rationale": [
+      "positive edge",
+      "acceptable threshold distance",
+      "terminal bucket neighbor check skipped",
+      "too early"
+    ],
+    "outcomes": [
+      {
+        "label": "Will the highest temperature in Seoul be 7°C or below on March 29?",
+        "market_prob": 0.003,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0018,
+        "edge": -0.0012,
+        "ev_per_dollar": -0.0012,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-7corbelow",
+        "condition_id": "0x1b184cdfb3a2d0f5b0bb2eb4dcf3e1f1b68b8f4cb56b74828cf20a92697c0f38",
+        "liquidity": 1474.54,
+        "volume": 528.16,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.003",
+          "0.997"
+        ],
+        "clean_label": "7°C or below"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 8°C on March 29?",
+        "market_prob": 0.0045,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.002,
+        "edge": -0.0025,
+        "ev_per_dollar": -0.0025,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-8c",
+        "condition_id": "0x9878bd1b29c17261b0aa08c482b8a9040077334fb1a82236bb341823e4c27eb8",
+        "liquidity": 2077.73,
+        "volume": 543.13,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0045",
+          "0.9955"
+        ],
+        "clean_label": "8°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 9°C on March 29?",
+        "market_prob": 0.0195,
+        "raw_model_prob": 0.0001,
+        "model_prob": 0.0088,
+        "edge": -0.0107,
+        "ev_per_dollar": -0.0107,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-9c",
+        "condition_id": "0x0af282331e587b9ed4709710c37e4934cde5f4dfbb5bf7341a8b8003cc346153",
+        "liquidity": 1777.14,
+        "volume": 394.89,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0195",
+          "0.9805"
+        ],
+        "clean_label": "9°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 10°C on March 29?",
+        "market_prob": 0.0245,
+        "raw_model_prob": 0.0003,
+        "model_prob": 0.0112,
+        "edge": -0.0133,
+        "ev_per_dollar": -0.0133,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-10c",
+        "condition_id": "0xd44c031c119ecd478a40c7f5c3432f7583ff01c9292f32607feda6a2e45a47b7",
+        "liquidity": 1818.69,
+        "volume": 396.33,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0245",
+          "0.9755"
+        ],
+        "clean_label": "10°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 11°C on March 29?",
+        "market_prob": 0.055,
+        "raw_model_prob": 0.001,
+        "model_prob": 0.0253,
+        "edge": -0.0297,
+        "ev_per_dollar": -0.0297,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-11c",
+        "condition_id": "0x25b1588edc58a5611848dcf7976eae9af2b5f667c6991ed935d277a3a22731a6",
+        "liquidity": 1747.08,
+        "volume": 392.44,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.055",
+          "0.945"
+        ],
+        "clean_label": "11°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 12°C on March 29?",
+        "market_prob": 0.085,
+        "raw_model_prob": 0.0035,
+        "model_prob": 0.0402,
+        "edge": -0.0448,
+        "ev_per_dollar": -0.0448,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-12c",
+        "condition_id": "0x3f9208781eaebf8732f21047a11808d4016d72c286171e6561ec17532260aac3",
+        "liquidity": 1890.35,
+        "volume": 362.97,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.085",
+          "0.915"
+        ],
+        "clean_label": "12°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 13°C on March 29?",
+        "market_prob": 0.13,
+        "raw_model_prob": 0.0102,
+        "model_prob": 0.0641,
+        "edge": -0.0659,
+        "ev_per_dollar": -0.0659,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-13c",
+        "condition_id": "0x01724ad8905777cf1f0baf9c55e8d7e58795e30ab2afae6f56e25b8b612da5f1",
+        "liquidity": 1670.69,
+        "volume": 366.06,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.13",
+          "0.87"
+        ],
+        "clean_label": "13°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 14°C on March 29?",
+        "market_prob": 0.205,
+        "raw_model_prob": 0.0249,
+        "model_prob": 0.106,
+        "edge": -0.099,
+        "ev_per_dollar": -0.099,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-14c",
+        "condition_id": "0x30006af12acf4f442c04df981c2994450db1f3930dec10030812091d4cb1d9a0",
+        "liquidity": 1597.54,
+        "volume": 392.94,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.205",
+          "0.795"
+        ],
+        "clean_label": "14°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 15°C on March 29?",
+        "market_prob": 0.18,
+        "raw_model_prob": 0.0512,
+        "model_prob": 0.1091,
+        "edge": -0.0709,
+        "ev_per_dollar": -0.0709,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-15c",
+        "condition_id": "0x8df1ecc7f816cbf66910dcc9f6ccbe8fb2d88ae8256afd8244749cc9aecaffea",
+        "liquidity": 1611.61,
+        "volume": 365.06,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.18",
+          "0.82"
+        ],
+        "clean_label": "15°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 16°C on March 29?",
+        "market_prob": 0.17,
+        "raw_model_prob": 0.0884,
+        "model_prob": 0.1251,
+        "edge": -0.0449,
+        "ev_per_dollar": -0.0449,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-16c",
+        "condition_id": "0xda2a2746b95d00bb97eb54b91aa01f8affcb5da7c7b397f3a63d0baf4dd42609",
+        "liquidity": 1640.15,
+        "volume": 320.97,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.17",
+          "0.83"
+        ],
+        "clean_label": "16°C"
+      },
+      {
+        "label": "Will the highest temperature in Seoul be 17°C or higher on March 29?",
+        "market_prob": 0.23,
+        "raw_model_prob": 0.8203,
+        "model_prob": 0.4661,
+        "edge": 0.2361,
+        "ev_per_dollar": 0.2361,
+        "slug": "highest-temperature-in-seoul-on-march-29-2026-17corhigher",
+        "condition_id": "0x808a09e181d30615b28e90590b1ea9a37c1e90fa643e99d08d899ba68981083e",
+        "liquidity": 1172.12,
+        "volume": 907.38,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.23",
+          "0.77"
+        ],
+        "clean_label": "17°C or higher"
+      }
+    ]
+  },
+  {
+    "event_title": "Highest temperature in Toronto on March 29?",
+    "city": "Toronto",
+    "country": "Canada",
+    "target_date": "2026-03-29",
+    "hours_to_target_end": 85.95,
+    "unit": "C",
+    "forecast_temp_max": 11.0,
+    "best_outcome": "Will the highest temperature in Toronto be 10°C or higher on March 29?",
+    "best_outcome_market_prob": 0.5,
+    "raw_model_prob": 0.734,
+    "best_outcome_model_prob": 0.5936,
+    "edge": 0.0936,
+    "expected_value_per_dollar": 0.0936,
+    "threshold_distance": 1.0,
+    "liquidity": 418.52,
+    "volume": 401.02,
+    "slug": "highest-temperature-in-toronto-on-march-29-2026-10corhigher",
+    "condition_id": "0x691ee5521478b6d443714a740bf53e5789d3276e72a3a9acbfc18a3c71da7e2c",
+    "child_count": 11,
+    "sanity_passed": true,
+    "inversion_applied": false,
+    "stale_market": false,
+    "neighbor_ok": true,
+    "tier": "A",
+    "timing": "WAIT",
+    "size_pct": 0.0,
+    "size_usd": 0.0,
+    "rationale": [
+      "positive edge",
+      "acceptable threshold distance",
+      "terminal bucket neighbor check skipped",
+      "too early"
+    ],
+    "outcomes": [
+      {
+        "label": "Will the highest temperature in Toronto be 0°C or below on March 29?",
+        "market_prob": 0.0035,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0021,
+        "edge": -0.0014,
+        "ev_per_dollar": -0.0014,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-0corbelow",
+        "condition_id": "0x55171d590157fb541990dcd1d57ba0bd5274683f2104f958896b91dd6f39167e",
+        "liquidity": 1691.39,
+        "volume": 707.74,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0035",
+          "0.9965"
+        ],
+        "clean_label": "0°C or below"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 1°C on March 29?",
+        "market_prob": 0.0115,
+        "raw_model_prob": 0.0,
+        "model_prob": 0.0052,
+        "edge": -0.0063,
+        "ev_per_dollar": -0.0063,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-1c",
+        "condition_id": "0x32a48cffaa1622b5c84eb57620f83c06e0efb9a80fb118b380d50a731069b7db",
+        "liquidity": 2337.88,
+        "volume": 528.03,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0115",
+          "0.9885"
+        ],
+        "clean_label": "1°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 2°C on March 29?",
+        "market_prob": 0.03,
+        "raw_model_prob": 0.0002,
+        "model_prob": 0.0136,
+        "edge": -0.0164,
+        "ev_per_dollar": -0.0164,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-2c",
+        "condition_id": "0x9b7f012d0f6cba7e627c3ffd2f18ad4be44a31a0de70932975b302bdec4de0f0",
+        "liquidity": 1841.97,
+        "volume": 337.75,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.03",
+          "0.97"
+        ],
+        "clean_label": "2°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 3°C on March 29?",
+        "market_prob": 0.0195,
+        "raw_model_prob": 0.0007,
+        "model_prob": 0.0092,
+        "edge": -0.0103,
+        "ev_per_dollar": -0.0103,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-3c",
+        "condition_id": "0x5193d5c5334d6376b151066681ff21f1f6a324a693dd81a9282428553540656f",
+        "liquidity": 1688.08,
+        "volume": 201.77,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0195",
+          "0.9805"
+        ],
+        "clean_label": "3°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 4°C on March 29?",
+        "market_prob": 0.0295,
+        "raw_model_prob": 0.0025,
+        "model_prob": 0.0146,
+        "edge": -0.0149,
+        "ev_per_dollar": -0.0149,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-4c",
+        "condition_id": "0xe63463e30b6cf1b150654c043b659409bbe0bf3df71b069e61de1f15ced19ce2",
+        "liquidity": 1768.38,
+        "volume": 183.15,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.0295",
+          "0.9705"
+        ],
+        "clean_label": "4°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 5°C on March 29?",
+        "market_prob": 0.041,
+        "raw_model_prob": 0.0076,
+        "model_prob": 0.0226,
+        "edge": -0.0184,
+        "ev_per_dollar": -0.0184,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-5c",
+        "condition_id": "0xbd1abd60ccd442f7252fba19a26252c69a92b13d2b997bb0396d3d0144f6bc82",
+        "liquidity": 2110.53,
+        "volume": 228.99,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.041",
+          "0.959"
+        ],
+        "clean_label": "5°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 6°C on March 29?",
+        "market_prob": 0.065,
+        "raw_model_prob": 0.0194,
+        "model_prob": 0.0399,
+        "edge": -0.0251,
+        "ev_per_dollar": -0.0251,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-6c",
+        "condition_id": "0x56212c6210e656d70a7d553e175d8ae10a8a99ec03978f214f87514a3e284fcc",
+        "liquidity": 1674.18,
+        "volume": 182.96,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.065",
+          "0.935"
+        ],
+        "clean_label": "6°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 7°C on March 29?",
+        "market_prob": 0.11,
+        "raw_model_prob": 0.042,
+        "model_prob": 0.0726,
+        "edge": -0.0374,
+        "ev_per_dollar": -0.0374,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-7c",
+        "condition_id": "0xbb35c383f1565b70aef909d4dd201f7844a4f08b8232430266518680d560f053",
+        "liquidity": 2061.37,
+        "volume": 703.67,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.11",
+          "0.89"
+        ],
+        "clean_label": "7°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 8°C on March 29?",
+        "market_prob": 0.105,
+        "raw_model_prob": 0.0764,
+        "model_prob": 0.0893,
+        "edge": -0.0157,
+        "ev_per_dollar": -0.0157,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-8c",
+        "condition_id": "0xb870c30ea1af6fabfb9ee56c7cb1dffebf7a6fb7d300a48f8b16514528d88a91",
+        "liquidity": 1571.51,
+        "volume": 124.79,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.105",
+          "0.895"
+        ],
+        "clean_label": "8°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 9°C on March 29?",
+        "market_prob": 0.215,
+        "raw_model_prob": 0.1172,
+        "model_prob": 0.1612,
+        "edge": -0.0538,
+        "ev_per_dollar": -0.0538,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-9c",
+        "condition_id": "0xcd45a73f7b668d67704ded11141dc171c687dfbdef8df79d0078df321632e378",
+        "liquidity": 1571.78,
+        "volume": 136.89,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.215",
+          "0.785"
+        ],
+        "clean_label": "9°C"
+      },
+      {
+        "label": "Will the highest temperature in Toronto be 10°C or higher on March 29?",
+        "market_prob": 0.5,
+        "raw_model_prob": 0.734,
+        "model_prob": 0.5936,
+        "edge": 0.0936,
+        "ev_per_dollar": 0.0936,
+        "slug": "highest-temperature-in-toronto-on-march-29-2026-10corhigher",
+        "condition_id": "0x691ee5521478b6d443714a740bf53e5789d3276e72a3a9acbfc18a3c71da7e2c",
+        "liquidity": 418.52,
+        "volume": 401.02,
+        "raw_outcomes": [
+          "Yes",
+          "No"
+        ],
+        "raw_outcome_prices": [
+          "0.5",
+          "0.5"
+        ],
+        "clean_label": "10°C or higher"
+      }
+    ]
+  }
+]
